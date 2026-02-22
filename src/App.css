@@ -1,0 +1,103 @@
+/* ===== Navbar ===== */
+.navbar {
+  background-color: #1e7e34;
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar h2 {
+  color: white;
+  margin: 0;
+}
+
+.nav-links a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.nav-links a:hover {
+  text-decoration: underline;
+}
+
+/* ===== Auth Buttons ===== */
+.signin-btn {
+  background-color: white;
+  color: #1e7e34 !important;
+  padding: 8px 18px;
+  border-radius: 5px;
+}
+
+.signup-btn {
+  background-color: #28a745;
+  color: white !important;
+  padding: 8px 18px;
+  border-radius: 5px;
+}
+
+/* ===== Hero Section ===== */
+.hero {
+  padding: 100px 20px;
+  background: linear-gradient(to right, #28a745, #1e7e34);
+  color: white;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 40px;
+}
+
+.btn {
+  margin-top: 20px;
+  padding: 12px 25px;
+  background-color: white;
+  color: #1e7e34;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+/* ===== Cards ===== */
+.gigs {
+  padding: 40px;
+  text-align: center;
+}
+
+.gigs-container {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  width: 250px;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+/* ===== Forms ===== */
+.form-container {
+  width: 300px;
+  margin: 60px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form-container input {
+  padding: 10px;
+}
+
+.form-btn {
+  padding: 10px;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  cursor: pointer;
+}

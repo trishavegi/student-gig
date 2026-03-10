@@ -1,23 +1,34 @@
-
+import React from "react";
 import { Link } from "react-router-dom";
+import "./Navbar.css";
 
 function Navbar() {
   return (
-    <div className="navbar">
-      <h2>Student Gig</h2>
+    <nav className="navbar">
+      <div className="logo">Hyperlocal Student Gig Marketplace</div>
 
-      <div className="nav-links">
-        <Link to="/">Home</Link>
+      <ul className="nav-links">
+        <li>
+          <Link to="/" className="nav-link">Home</Link>
+        </li>
 
-        <Link to="/login" className="signin-btn">
-          Sign In
-        </Link>
+        <li>
+          <Link to="/how-it-works" className="nav-link">How It Works</Link>
+        </li>
 
-        <Link to="/register" className="signup-btn">
-          Sign Up
-        </Link>
-      </div>
-    </div>
+        <li className="login-btn">
+          <Link to="/login" className="nav-link">
+            Login
+          </Link>
+        </li>
+
+        <li className="signup-btn">
+          <Link to="/signup" className="nav-link">
+            Sign Up
+          </Link>
+        </li>
+      </ul>
+    </nav>
   );
 }
 
